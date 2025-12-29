@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Thaila Clinic & Pharmacy - Trusted Care, Close to Home</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&family=Sora:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for Professional Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Lottie Player -->
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <script src="doctorRouter.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Animated Background Particles -->
+    <div id="particles-container"></div>
+
+    <!-- Floating Medical Elements -->
+    <div class="floating-elements">
+        <div class="float-element" style="top: 10%; left: 5%;">
+            <i class="fas fa-heartbeat"></i>
+        </div>
+        <div class="float-element" style="top: 30%; right: 10%;">
+            <i class="fas fa-user-nurse"></i>
+        </div>
+        <div class="float-element" style="top: 60%; left: 8%;">
+            <i class="fas fa-hospital-user"></i>
+        </div>
+        <div class="float-element" style="bottom: 15%; right: 5%;">
+            <i class="fas fa-ambulance"></i>
+        </div>
+    </div>
+
+    <!-- Premium Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <a href="#home" style="text-decoration: none;">
+                <div class="logo-container">
+                    <div class="logo-circle">
+                        <img src="assets/thaila logo.png" alt="Sri Thaila Clinic Logo" width="56">
+                    </div>
+                    <div class="logo-text">
+                        <h1>SRI THAILA CLINIC</h1>
+                        <!-- <p>Trusted Care, Close to Home</p> -->
+                    </div>
+                </div>
+            </a>
+
+            <nav class="nav" id="nav">
+                <a href="#home" class="nav-link">HOME</a>
+    <a href="#aboutus" class="nav-link">ABOUT</a>
+    <a href="#specialities" class="nav-link">SPECIALITIES</a>
+    <a href="#services" class="nav-link">SERVICES</a>
+    <a href="#gallery" class="nav-link">GALLERY</a>
+    <a href="#testimonials" class="nav-link">TESTIMONIALS</a>
+    <a href="#contact" class="nav-link">CONTACT</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#appointment" class="btn-primary">
+                    <span>BOOK APPOINTMENT</span>
+                    <i class="fas fa-calendar-check"></i>
+                </a>
+            </div>
+
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section with 3D Elements -->
+    <section class="hero" id="home">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-content" data-scroll-animation>
+                <div class="badge-24hr">
+                    <i class="fas fa-clock"></i>
+                    <span>24/7 CARE</span>
+                </div>
+               
+                <h1 class="hero-title">
+                    Trusted Care,<br>
+                     <span class="gradient-text">Close to Home</span>
+                </h1>
+
+                <p class="hero-subtitle">
+    We are a multispeciality clinic dedicated to bridging the gap between patients and speciality doctors. 
+    With a team of trusted specialists, we make quality healthcare simple, affordable, and easily accessible for every family.
+</p>
+
+            
+
+                <div class="hero-buttons">
+                    <a href="#appointment" class="btn-hero-primary">
+                        <span>SCHEDULE CONSULTATION</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#specialities" class="btn-hero-secondary">
+                        <span>EXPLORE SERVICES</span>
+                        <i class="fas fa-arrow-circle-right"></i>
+                    </a>
+                </div>
+
+
+                <div class="hero-badges">
+    <div class="badge-item">
+        <i class="fas fa-check-circle"></i>
+        <span>24/7 Available</span>
+    </div>
+    <div class="badge-item">
+        <i class="fas fa-user-md"></i>
+        <span>Expert Specialists</span>
+    </div>
+    <div class="badge-item">
+        <i class="fas fa-award"></i>
+        <span>Quality Care</span>
+    </div>
+</div>
+            </div>
+
+            <div class="hero-visual" data-scroll-animation>
+                <div class="lottie-container">
+                    <lottie-player src="assets/doctors.json" background="transparent" speed="1"
+                        style="width: 100%; height: 100%;" loop autoplay>
+                    </lottie-player>
+                </div>
+
+                <div class="floating-cards">
+                    <div class="info-card card-1">
+                        <i class="fas fa-hospital"></i>
+                        <div>
+                            <h4>Complete Care</h4>
+                            <p>All services available</p>
+                        </div>
+                    </div>
+                    <div class="info-card card-2">
+                        <i class="fas fa-user-md"></i>
+                        <div>
+                            <h4>Expert Team</h4>
+                            <p>Experienced specialists</p>
+                        </div>
+                    </div>
+                    <div class="info-card card-3">
+                        <i class="fas fa-ambulance"></i>
+                        <div>
+                            <h4>24/7 Available</h4>
+                            <p>Round-the-clock care</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Key Services Highlight -->
+<section class="key-services-section" id="key-services-highlight" data-scroll-animation>
+    <div class="container">
+        <div class="key-services-content">
+            <div class="key-services-icon">
+                <i class="fas fa-hospital-alt"></i>
+            </div>
+            <div class="key-services-text">
+                <h3>Your One-Stop Healthcare Solution</h3>
+                <p>Your one-stop clinic for expert consultations, lab testing, ECG, ultrasound, and round-the-clock OP & IP services — convenient, reliable, and accessible</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Women's Health Care Highlight -->
+
+
+<!-- About Us Section -->
+<section class="aboutus" id="aboutus" data-scroll-animation>
+    <div class="container">
+        <div class="section-header center">
+            <span class="section-label">OUR STORY</span>
+            <h2 class="section-title">About Sri Thaila Clinic</h2>
+        </div>
+
+        <div class="about-content">
+            <p class="about-text">
+                Our clinic was founded in 2020 by Gynecologist Dr. S. Shwetha with a clear mission—to offer specialised, 
+                high-quality healthcare in a setting that is simple, affordable, and patient-friendly.
+            </p>
+            <p class="about-text">
+                We began with our first centre in Nanganallur and have now expanded to our second branch at 
+                Hasthinapuram, Chrompet, serving the community with dedication and trust.
+            </p>
+            <p class="about-text">
+                Over the years, the clinic has grown into a multispeciality centre bringing together experienced 
+                doctors, advanced diagnostics, and 24/7 clinical support. Guided by a commitment to ethical practice, 
+                transparent care, and accessible specialist services, we continue to grow as a trusted healthcare 
+                destination for the community.
+            </p>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Why Choose Us Section -->
+<section class="why-choose-us" data-scroll-animation>
+    <div class="container">
+        <div class="section-header center">
+            <span class="section-label">WHY CHOOSE US</span>
+            <h2 class="section-title">Skip the Complexity, Get Expert Care</h2>
+            <p class="section-description">
+                Skip the long waits and complexity of large hospital systems — experience fast specialist access, 
+                same-day reports, and clear, straightforward care
+            </p>
+        </div>
+
+        <div class="why-choose-grid">
+            <div class="why-card" data-scroll-animation>
+                <div class="why-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3>Fast Specialist Access</h3>
+                <p>No long waiting times. Get appointments with specialists quickly and conveniently</p>
+            </div>
+
+            <div class="why-card" data-scroll-animation>
+                <div class="why-icon">
+                    <i class="fas fa-file-medical-alt"></i>
+                </div>
+                <h3>Same-Day Reports</h3>
+                <p>Quick diagnostic results so you can start treatment without unnecessary delays</p>
+            </div>
+
+            <div class="why-card" data-scroll-animation>
+                <div class="why-icon">
+                    <i class="fas fa-comments"></i>
+                </div>
+                <h3>Clear Communication</h3>
+                <p>Straightforward care with doctors who explain everything in simple terms</p>
+            </div>
+
+            <div class="why-card" data-scroll-animation>
+                <div class="why-icon">
+                    <i class="fas fa-hand-holding-heart"></i>
+                </div>
+                <h3>Personalized Attention</h3>
+                <p>Every patient receives individualized care tailored to their specific needs</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Vision & Mission Section -->
+<section class="vision-mission" data-scroll-animation>
+    <div class="container">
+        <div class="section-header center">
+            <span class="section-label">OUR COMMITMENT</span>
+            <h2 class="section-title">Guided by Purpose, Driven by Care</h2>
+        </div>
+
+        <div class="vm-grid">
+            <div class="vm-card vision-card">
+                <div class="vm-icon">
+                    <i class="fas fa-eye"></i>
+                </div>
+                <h3>OUR VISION</h3>
+                <p class="vm-main">
+                    We envision a world where healthcare is more than just a service — it's a caring experience. 
+                    Accessible, affordable, and delivered with genuine compassion, ensuring every patient, every 
+                    family, every day receives the attention and care they truly deserve.
+                </p>
+            </div>
+
+            <div class="vm-card mission-card">
+                <div class="vm-icon">
+                    <i class="fas fa-bullseye"></i>
+                </div>
+                <h3>OUR MISSION</h3>
+                <ul class="mission-list">
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Comprehensive Care:</strong>
+                            <p>Trusted specialists from every field under one roof</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Accessible & Fair:</strong>
+                            <p>Advanced services at fair costs, with free care for those in need</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Compassionate Approach:</strong>
+                            <p>Every patient receives empathy, respect, and personalized attention</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Community Focused:</strong>
+                            <p>Bridging the gap between expert care and the community</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Patient Empowerment:</strong>
+                            <p>Educating and guiding patients for confident health decisions</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Specialities Section -->
+    <section class="specialities" id="specialities">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">COMPREHENSIVE CARE</span>
+                <h2 class="section-title">Our Medical Specialities</h2>
+                <p class="section-description">Expert care across all medical disciplines, delivered with compassion and
+                    cutting-edge technology</p>
+            </div>
+
+            <div class="specialities-grid">
+                <div class="specialty-card" data-scroll-animation>
+                    <div class="specialty-icon">
+                        <i class="fas fa-baby-carriage"></i>
+                    </div>
+                    <h3>Maternity & Obstetric Care</h3>
+                    <p>Complete pregnancy care from conception to postpartum</p>
+                    <div class="card-hover-line"></div>
+                </div>
+
+                <div class="specialty-card" data-scroll-animation>
+                    <div class="specialty-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Fertility & Reproductive Medicine</h3>
+                    <p>Advanced fertility treatments and reproductive health services</p>
+                    <div class="card-hover-line"></div>
+                </div>
+
+                <div class="specialty-card" data-scroll-animation>
+                    <div class="specialty-icon">
+                        <i class="fas fa-user-nurse"></i>
+                    </div>
+                    <h3>Gynaecology & Women's Health</h3>
+                    <p>Comprehensive women's health and wellness services</p>
+                    <div class="card-hover-line"></div>
+                </div>
+
+                <div class="specialty-card" data-scroll-animation>
+                    <div class="specialty-icon">
+                        <i class="fas fa-venus"></i>
+                    </div>
+                    <h3>Cosmetic Gynaecology</h3>
+                    <p>Advanced aesthetic and reconstructive procedures</p>
+                    <div class="card-hover-line"></div>
+                </div>
+
+                <div class="specialty-card" data-scroll-animation>
+                    <div class="specialty-icon">
+                        <i class="fas fa-procedures"></i>
+                    </div>
+                    <h3>General Surgery</h3>
+                    <p>Expert surgical care with minimally invasive techniques</p>
+                    <div class="card-hover-line"></div>
+                </div>
+
+                <div class="specialty-card" data-scroll-animation>
+                    <div class="specialty-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <h3>General Medicine</h3>
+                    <p>Comprehensive primary and preventive healthcare</p>
+                    <div class="card-hover-line"></div>
+                </div>
+
+                <div class="specialty-card" data-scroll-animation>
+                    <div class="specialty-icon">
+                        <i class="fas fa-syringe"></i>
+                    </div>
+                    <h3>Diabetology Clinic</h3>
+                    <p>Specialized diabetes management and prevention</p>
+                    <div class="card-hover-line"></div>
+                </div>
+
+                <div class="specialty-card" data-scroll-animation>
+                    <div class="specialty-icon">
+                        <i class="fas fa-walking"></i>
+                    </div>
+                    <h3>Geriatric (Senior Care)</h3>
+                    <p>Dedicated care for our senior community members</p>
+                    <div class="card-hover-line"></div>
+                </div>
+
+                <div class="specialty-card" data-scroll-animation>
+                    <div class="specialty-icon">
+                        <!-- <i class="fas fa-stomach"></i> -->
+                        <i class="fa-solid fa-fire-flame-simple"></i>
+                    </div>
+                    <h3>Surgical Gastroenterology</h3>
+                    <p>Advanced digestive system surgical care</p>
+                    <div class="card-hover-line"></div>
+                </div>
+
+                <div class="specialty-card" data-scroll-animation>
+                    <div class="specialty-icon">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <h3>Dermatology & Skin Care</h3>
+                    <p>Complete skin, hair, and cosmetic treatments</p>
+                    <div class="card-hover-line"></div>
+                </div>
+
+                <div class="specialty-card" data-scroll-animation>
+                    <div class="specialty-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3>Pediatrics & Child Health</h3>
+                    <p>Expert care for infants, children, and adolescents</p>
+                    <div class="card-hover-line"></div>
+                </div>
+
+                <div class="specialty-card" data-scroll-animation>
+                    <div class="specialty-icon">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h3>Nutrition & Diet Consultation</h3>
+                    <p>Personalized nutrition plans and dietary guidance</p>
+                    <div class="card-hover-line"></div>
+                </div>
+
+                <div class="specialty-card" data-scroll-animation>
+                    <div class="specialty-icon">
+                        <i class="fas fa-bone"></i>
+                    </div>
+                    <h3>Orthopedics & Bone Health</h3>
+                    <p>Comprehensive musculoskeletal care and treatment</p>
+                    <div class="card-hover-line"></div>
+                </div>
+
+                <div class="specialty-card" data-scroll-animation>
+                    <div class="specialty-icon">
+                        <i class="fas fa-x-ray"></i>
+                    </div>
+                    <h3>Radiology & Imaging Services</h3>
+                    <p>State-of-the-art diagnostic imaging facilities</p>
+                    <div class="card-hover-line"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+<section class="services-section" id="services">
+    <div class="container">
+        <div class="section-header center">
+            <span class="section-label">OUR SERVICES</span>
+            <h2 class="section-title">Comprehensive Healthcare Services</h2>
+            <p class="section-description">Round-the-clock medical care with advanced diagnostics and expert consultations</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card" data-scroll-animation>
+                <div class="service-number">01</div>
+                <div class="service-icon">
+                    <i class="fas fa-user-md"></i>
+                </div>
+                <h3>Expert Consultations</h3>
+                <p>Access to experienced specialists across multiple medical fields for comprehensive diagnosis and treatment planning</p>
+            </div>
+
+            <div class="service-card" data-scroll-animation>
+                <div class="service-number">02</div>
+                <div class="service-icon">
+                    <i class="fas fa-vials"></i>
+                </div>
+                <h3>Lab Testing</h3>
+                <p>Advanced diagnostic laboratory with same-day results for blood tests, cultures, and specialized investigations</p>
+            </div>
+
+            <div class="service-card" data-scroll-animation>
+                <div class="service-number">03</div>
+                <div class="service-icon">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <h3>ECG Services</h3>
+                <p>Electrocardiogram testing for cardiac health assessment with immediate interpretation by specialists</p>
+            </div>
+
+            <div class="service-card" data-scroll-animation>
+                <div class="service-number">04</div>
+                <div class="service-icon">
+                    <i class="fas fa-x-ray"></i>
+                </div>
+                <h3>Ultrasound Imaging</h3>
+                <p>State-of-the-art ultrasound technology for accurate diagnostic imaging across all medical specialties</p>
+            </div>
+
+            <div class="service-card" data-scroll-animation>
+                <div class="service-number">05</div>
+                <div class="service-icon">
+                    <i class="fas fa-clinic-medical"></i>
+                </div>
+                <h3>24/7 OP Services</h3>
+                <p>Round-the-clock outpatient services for emergencies, consultations, and routine medical care</p>
+            </div>
+
+            <div class="service-card" data-scroll-animation>
+                <div class="service-number">06</div>
+                <div class="service-icon">
+                    <i class="fas fa-hospital"></i>
+                </div>
+                <h3>IP Services</h3>
+                <p>Comfortable inpatient facilities with 24/7 nursing care and monitoring for patients requiring admission</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+   
+    <!-- About Dr. S. Shwetha -->
+<section class="doctor-profile-section" id="doctor-shwetha">
+    <div class="container">
+        <div class="section-header center">
+            <span class="section-label">OUR FOUNDER</span>
+            <h2 class="section-title">Dr. S. Shwetha</h2>
+            <p class="doctor-credentials">MS (OBG), FMAS, DMAS, FRM, Diploma in Cosmetic Gynecology</p>
+            <p class="doctor-designation">Consultant Obstetrician & Gynaecologist | Laparoscopic Surgeon | Infertility Specialist</p>
+        </div>
+
+        <div class="doctor-profile-grid">
+            <div class="doctor-profile-image" data-scroll-animation>
+                <div class="doctor-placeholder-profile">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+                <div class="doctor-experience-badge">
+                    <i class="fas fa-award"></i>
+                    <div>
+                        <strong>10+ Years</strong>
+                        <span>Experience</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="doctor-profile-content" data-scroll-animation>
+                <h3>About Dr. Shwetha</h3>
+                <p class="doctor-bio">
+                    Dr. Shwetha, Director of Sri Thaila Clinic, Consultant in Obstetrics and Gynaecology, holding an MBBS, 
+                    MS in Obstetrics and Gynaecology, a Diploma in Cosmetic Gynaecology, a Fellowship in Laparoscopy (FMAS, DMAS), 
+                    and a Fellowship in Reproductive Medicine (FRM). She specializes in managing high-risk pregnancies, performing 
+                    minimal invasive surgeries and laparoscopies, and providing expert care in menopause, cancer screening, 
+                    gynaecologic oncology, and colposcopy.
+                </p>
+                <p class="doctor-bio">
+                    Her training in cosmetic gynaecology allows her to offer specialized care for women's intimate health, 
+                    combining aesthetics with functionality. A strong advocate for safe and natural vaginal deliveries, 
+                    Dr. Shwetha guides mothers with personalized support throughout pregnancy, including exercise, nutrition, 
+                    and lifestyle modifications to ensure a healthy pregnancy and delivery.
+                </p>
+                <p class="doctor-bio">
+                    She is also passionate about preventive oncology, offering comprehensive cancer screening and education 
+                    to help women take proactive steps for their health. Committed to holistic, patient-centered care, 
+                    Dr. Shwetha focuses on adolescent health, nutritional and lifestyle guidance for conditions like PCOD, 
+                    and empowering women to make informed health decisions. Her expertise, coupled with a compassionate and 
+                    approachable demeanor, makes her a trusted and reliable healthcare provider in Obstetrics and Gynaecology.
+                </p>
+
+                <h3 class="expertise-heading">Areas of Expertise</h3>
+                <div class="expertise-grid">
+                    <div class="expertise-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Normal Deliveries</span>
+                    </div>
+                    <div class="expertise-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Vaginal Birth after C-Section (VBAC)</span>
+                    </div>
+                    <div class="expertise-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>High Risk Pregnancies</span>
+                    </div>
+                    <div class="expertise-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Gynaecologic Endoscopic Surgery</span>
+                    </div>
+                    <div class="expertise-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Laparoscopic Myomectomy</span>
+                    </div>
+                    <div class="expertise-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Total Laparoscopic Hysterectomy</span>
+                    </div>
+                    <div class="expertise-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Endometriosis-Laparoscopic Surgery</span>
+                    </div>
+                    <div class="expertise-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>LNG–IUS Insertion</span>
+                    </div>
+                    <div class="expertise-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Gynaecologic Oncology</span>
+                    </div>
+                    <div class="expertise-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Hysteroscopic Polypectomy</span>
+                    </div>
+                    <div class="expertise-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Hysteroscopic Septal Resection</span>
+                    </div>
+                    <div class="expertise-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Hysteroscopic Fibroid Removal</span>
+                    </div>
+                    <div class="expertise-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Tubal Recanalisation Surgery</span>
+                    </div>
+                    <div class="expertise-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>PCOS Management</span>
+                    </div>
+                    <div class="expertise-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Fertility Treatment</span>
+                    </div>
+                    <div class="expertise-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Menopause Management</span>
+                    </div>
+                </div>
+
+                <div class="doctor-articles">
+                    <h3>Latest Articles</h3>
+                    <p class="articles-note"><em>Articles section coming soon. Check back for expert insights on women's health.</em></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- Facilities Section -->
+
+    <!-- Gallery Section -->
+<section class="gallery-section" id="gallery">
+    <div class="container">
+        <div class="section-header center">
+            <span class="section-label">OUR FACILITY</span>
+            <h2 class="section-title">Clinic Gallery</h2>
+            <p class="section-description">Take a virtual tour of our modern, well-equipped healthcare facility</p>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item" data-scroll-animation>
+                <div class="gallery-placeholder">
+                    <i class="fas fa-image"></i>
+                    <p>Reception Area</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-scroll-animation>
+                <div class="gallery-placeholder">
+                    <i class="fas fa-image"></i>
+                    <p>Consultation Rooms</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-scroll-animation>
+                <div class="gallery-placeholder">
+                    <i class="fas fa-image"></i>
+                    <p>Diagnostic Laboratory</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-scroll-animation>
+                <div class="gallery-placeholder">
+                    <i class="fas fa-image"></i>
+                    <p>Ultrasound Room</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-scroll-animation>
+                <div class="gallery-placeholder">
+                    <i class="fas fa-image"></i>
+                    <p>Operation Theater</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-scroll-animation>
+                <div class="gallery-placeholder">
+                    <i class="fas fa-image"></i>
+                    <p>Waiting Area</p>
+                </div>
+            </div>
+        </div>
+
+        <p class="gallery-note">📸 Actual clinic photos will be added soon</p>
+    </div>
+</section>
+
+    <!-- Testimonials Section with Slider -->
+    <section class="testimonials" id="testimonials" data-scroll-animation>
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">PATIENT REVIEWS</span>
+                <h2 class="section-title">What Our Patients Say</h2>
+                <p class="section-description">Real feedback from satisfied patients who trust us with their health</p>
+            </div>
+
+            <div class="testimonial-slider-container">
+                <div class="testimonial-wrapper">
+                    <!-- Slides will be inserted by testimonialSlider.js -->
+                </div>
+
+                <!-- Navigation Buttons -->
+                <button class="testimonial-nav testimonial-prev" aria-label="Previous testimonial">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="testimonial-nav testimonial-next" aria-label="Next testimonial">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+
+                <!-- Dots/Pagination -->
+                <div class="testimonial-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation Hours -->
+    <section class="consultation-hours" data-scroll-animation>
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">DOCTOR AVAILABILITY</span>
+                <h2 class="section-title">Consultation Hours</h2>
+            </div>
+
+            <div class="hours-grid">
+                <div class="hour-card">
+                    <div class="hour-icon">
+                        <i class="fas fa-user-nurse"></i>
+                    </div>
+                    <h3>Gynaecologist</h3>
+                    <p class="time">9:00 AM – 5:00 PM</p>
+                    <p class="days">Monday to Saturday</p>
+                </div>
+
+                <div class="hour-card">
+                    <div class="hour-icon">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <h3>Dermatology</h3>
+                    <p class="time">9:00 AM – 11:00 AM</p>
+                    <p class="days">Sunday</p>
+                </div>
+
+                <div class="hour-card">
+                    <div class="hour-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <h3>General Medicine & Diabetology</h3>
+                    <p class="time">4:00 PM – 8:00 PM</p>
+                    <p class="days">Thursday</p>
+                </div>
+
+                <div class="hour-card">
+                    <div class="hour-icon">
+                        <i class="fas fa-procedures"></i>
+                    </div>
+                    <h3>General Surgery</h3>
+                    <p class="time">4:00 PM – 6:00 PM</p>
+                    <p class="days">Monday, Wednesday, Friday</p>
+                </div>
+
+                <div class="hour-card">
+                    <div class="hour-icon">
+                        <i class="fa-solid fa-house-medical"></i>
+                    </div>
+                    <h3>Surgical Gastroenterology</h3>
+                    <p class="time">4:00 PM – 6:00 PM</p>
+                    <p class="days">Tuesday, Thursday, Saturday</p>
+                </div>
+
+                <div class="hour-card">
+                    <div class="hour-icon">
+                        <i class="fas fa-bone"></i>
+                    </div>
+                    <h3>Orthopedics</h3>
+                    <p class="time">6:00 PM – 7:00 PM</p>
+                    <p class="days">Tuesday, Saturday</p>
+                </div>
+
+                <div class="hour-card">
+                    <div class="hour-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3>Pediatrics</h3>
+                    <p class="time">7:00 PM – 9:00 PM</p>
+                    <p class="days">Wednesday, Friday</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section class="appointment" id="appointment">
+        <div class="container">
+            <div class="appointment-wrapper">
+                <div class="appointment-content" data-scroll-animation>
+                    <span class="section-label">BOOK YOUR VISIT</span>
+                    <h2 class="section-title">Schedule an Appointment</h2>
+                    <p>Take the first step towards better health. Our team is ready to provide you with expert care.</p>
+
+                    <div class="appointment-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Quick 15-minute response</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Flexible scheduling options</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Confirmation via SMS & WhatsApp</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-methods">
+                        <a href="tel:9894060645" class="contact-method">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>98940 60645</p>
+                            </div>
+                        </a>
+                        <a href="https://wa.me/917176660645" class="contact-method" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>91766 60645</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="appointment-form-container" data-scroll-animation>
+                    <form class="appointment-form" id="appointmentForm">
+                        <div class="form-group">
+                            <label>Full Name *</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-user"></i>
+                                <input type="text" name="name" placeholder="Enter your full name" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Phone Number *</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-phone"></i>
+                                    <input type="tel" name="phone" placeholder="10-digit mobile number" required
+                                        pattern="[0-9]{10}">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Email</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-envelope"></i>
+                                    <input type="email" name="email" placeholder="your.email@example.com">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Preferred Date *</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <input type="date" name="date" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Preferred Time *</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-clock"></i>
+                                    <select name="time" required>
+                                        <option value="">Select time</option>
+                                        <option value="morning">Morning (9 AM - 12 PM)</option>
+                                        <option value="afternoon">Afternoon (12 PM - 4 PM)</option>
+                                        <option value="evening">Evening (4 PM - 8 PM)</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Department *</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-hospital-user"></i>
+                                <select name="department" required>
+                                    <option value="">Choose a speciality</option>
+                                    <option value="gynaecology">Gynaecology & Women's Health</option>
+                                    <option value="maternity">Maternity & Obstetric Care</option>
+                                    <option value="fertility">Fertility & Reproductive Medicine</option>
+                                    <option value="surgery">General Surgery</option>
+                                    <option value="medicine">General Medicine</option>
+                                    <option value="diabetology">Diabetology</option>
+                                    <option value="pediatrics">Pediatrics</option>
+                                    <option value="dermatology">Dermatology</option>
+                                    <option value="orthopedics">Orthopedics</option>
+                                    <option value="gastroenterology">Surgical Gastroenterology</option>
+                                    <option value="nutrition">Nutrition & Diet</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Additional Notes</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-comment-medical"></i>
+                                <textarea name="message" rows="3"
+                                    placeholder="Tell us about your health concern or any specific requirements"></textarea>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-submit">
+                            <span>CONFIRM APPOINTMENT</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+
+                        <p class="form-note">
+                            <i class="fas fa-shield-alt"></i>
+                            Your information is secure and confidential
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">GET IN TOUCH</span>
+                <h2 class="section-title">Visit Us Today</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info" data-scroll-animation>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>OUR LOCATION</h3>
+                            <p>Plot No. 1-A1, Dr. Rajendra Prasad Road,<br>
+                                Gayathri Nagar, Hasthinapuram,<br>
+                                Chrompet – 600044, Chennai</p>
+                            <a href="https://maps.app.goo.gl/yctj22a67qqpYWMU7" target="_blank" class="link-button">
+                                <span>Get Directions</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>PHONE NUMBERS</h3>
+                            <p><strong>Primary:</strong> <a href="tel:9894060645">98940 60645</a></p>
+                            <p><strong>Landline:</strong> <a href="tel:04422236645">044 – 2223 6645</a></p>
+                            <p><strong>WhatsApp:</strong> <a href="https://wa.me/917176660645">91766 60645</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>EMAIL ADDRESS</h3>
+                            <p><a href="mailto:srithalahealthcare@gmail.com">srithalahealthcare@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>WORKING HOURS</h3>
+                            <p class="hours-24">24/7 CARE AVAILABLE</p>
+                            <p class="hours-detail">Round-the-clock emergency and general services</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-container" data-scroll-animation>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.1234567890123!2d80.1234567890123!3d12.9876543210987!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDU5JzE1LjYiTiA4MMKwMDcnMjQuNCJF!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
+                        width="100%" height="100%" style="border:0; border-radius: 20px;" allowfullscreen=""
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                    <a href="https://maps.app.goo.gl/yctj22a67qqpYWMU7" target="_blank" class="map-overlay">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <span>Open in Google Maps</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <div class="logo-circle">
+                                <img src="assets/thaila logo name.png" alt="Sri Thaila Clinic Logo" width="56">
+                            </div>
+                            <div>
+                                <h3>SRI THAILA CLINIC</h3>
+                                <p>Trusted Care, Close to Home</p>
+                            </div>
+                        </div>
+                        <p class="footer-text">Your neighbourhood multispeciality clinic providing comprehensive
+                            healthcare services with compassion and expertise.</p>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://wa.me/917176660645" target="_blank" aria-label="WhatsApp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="#" aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>QUICK LINKS</h4>
+                        
+<ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#aboutus">About Us</a></li>
+    <li><a href="#specialities">Specialities</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact Us</a></li>
+</ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>SPECIALITIES</h4>
+                        <ul>
+                            <li><a href="#specialities">Gynaecology</a></li>
+                            <li><a href="#specialities">Maternity Care</a></li>
+                            <li><a href="#specialities">Pediatrics</a></li>
+                            <li><a href="#specialities">General Surgery</a></li>
+                            <li><a href="#specialities">Diabetology</a></li>
+                            <li><a href="#specialities">Dermatology</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>CONTACT INFO</h4>
+                        <ul class="contact-list">
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Plot No. 1-A1, Dr. Rajendra Prasad Road, Gayathri Nagar, Hasthinapuram, Chrompet –
+                                    600044</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-phone-alt"></i>
+                                <span><a href="tel:9894060645">98940 60645</a></span>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <span><a
+                                        href="mailto:srithalahealthcare@gmail.com">srithalahealthcare@gmail.com</a></span>
+                            </li>
+                            <li>
+                                <i class="fas fa-clock"></i>
+                                <span>Open 24 Hours</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 Sri Thaila Clinic & Pharmacy. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <span>•</span>
+                    <a href="#">Terms of Service</a>
+                    <span>•</span>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/917176660645" class="whatsapp-float" target="_blank" aria-label="Contact via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="pulse-ring"></span>
+    </a>
+
+    <!-- Call Floating Button -->
+    <a href="tel:9894060645" class="call-float" aria-label="Call us">
+        <i class="fas fa-phone-alt"></i>
+        <span class="pulse-ring"></span>
+    </a>
+
+    <script src="testimonialDb.js"></script>
+    <script src="testimonialSlider.js"></script>
+    <script src="doctorRouter.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
